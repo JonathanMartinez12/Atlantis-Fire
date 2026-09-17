@@ -17,6 +17,7 @@ export const navigation = {
     { name: 'About', href: '/about' },
     { name: 'Our Companies', href: '/companies' },
     { name: 'News', href: '/news' },
+    { name: 'Careers', href: '/careers' },
   ],
 }
 

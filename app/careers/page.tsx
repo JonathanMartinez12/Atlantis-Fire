@@ -32,10 +32,23 @@ export default function CareersPage() {
           </h1>
 
           {/* Body */}
-          <p className="body-palatino-18 text-black max-w-[900px] mx-auto">
+          <p className="body-palatino-18 text-black max-w-[900px] mx-auto mb-[24px]">
             Atlantis Fire Protection and our family of companies are always looking
             for talented people who share our commitment to safety, quality, and
             operational excellence. Explore our current openings below.
+          </p>
+
+          <p className="body-palatino-18 text-black max-w-[900px] mx-auto">
+            If you don&apos;t see an opening that matches your experience, we&apos;d
+            still love to hear from you as we&apos;re continually hiring for our
+            growing team. Send your resume to{' '}
+            <a
+              href="mailto:HR@AtlantisFire.com?subject=Resume Submission - Atlantis Fire Careers"
+              className="text-coral hover:underline"
+            >
+              HR@AtlantisFire.com
+            </a>
+            , and let us know you&apos;d like to join the Atlantis family.
           </p>
         </div>
       </section>

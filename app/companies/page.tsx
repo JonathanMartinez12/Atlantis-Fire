@@ -397,6 +397,71 @@ export default function CompaniesPage() {
       </section>
 
       {/* ============================================================
+          SECTION 6B: AUSTIN MORGAN FIRE & SAFETY
+          All blue background, logo on left, quote below
+          ============================================================ */}
+      <section className="w-full bg-[#E5EEF8]">
+        <div className="max-w-[1440px] mx-auto">
+          {/* Top Section: Logo and Content Side by Side */}
+          <div className="flex flex-col lg:flex-row-reverse">
+            {/* Right Content */}
+            <div className="flex-1 p-[60px] lg:p-[80px]">
+              {/* Location Label */}
+              <p className="font-avenir font-bold text-navy text-[14px] uppercase tracking-wide mb-[16px]">
+                NORTH TEXAS
+              </p>
+
+              {/* Company Name */}
+              <h2 className="font-serif text-navy text-[36px] md:text-[42px] lg:text-[48px] leading-tight mb-[24px]">
+                Austin Morgan Fire &amp; Safety, Inc.
+              </h2>
+
+              {/* Tagline */}
+              <p className="body-palatino-18 text-black font-semibold mb-[24px]">
+                A North Texas fire alarm specialist serving the Dallas–Fort Worth area since 1993.
+              </p>
+
+              {/* Body Text */}
+              <p className="body-palatino-18 text-black mb-[24px]">
+                Austin Morgan Fire installs fire alarm systems for new construction and helps property owners and facility managers keep existing systems in service through inspections, testing, repairs, and 24/7 monitoring. The team also provides portable fire extinguisher service and has worked with hotels, multifamily communities, schools, healthcare facilities, and commercial properties.
+              </p>
+
+              <p className="body-palatino-18 text-black mb-[32px]">
+                Austin Morgan Fire brings more than three decades of fire alarm experience to the Atlantis Fire family and extends its presence into North Texas.
+              </p>
+
+              {/* VISIT SITE Button */}
+              <Button href="https://www.austinmorganfire.com/" variant="primary" size="md">
+                VISIT SITE
+              </Button>
+            </div>
+
+            {/* Left Logo */}
+            <div className="flex-1 flex items-center justify-center p-[60px] lg:p-[80px]">
+              <div className="relative w-full max-w-[300px]" style={{ aspectRatio: '1/1' }}>
+                <Image
+                  src="/austin_morgan_logo.png"
+                  alt="Austin Morgan Fire &amp; Safety"
+                  fill
+                  className="object-contain"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Quote Section Below */}
+          <div className="max-w-[1200px] mx-auto px-[60px] lg:px-[80px] pb-[60px] lg:pb-[80px]">
+            <p className="font-serif italic text-navy text-[16px] leading-relaxed mb-[16px]">
+              &quot;Austin Morgan has been serving customers in the Dallas-Fort Worth area since 1993, and I am incredibly proud of the business and relationships we have built over the years. Finding the right partner was important to me. I wanted to align with a company that understands this industry, values its people, and shares our commitment to taking care of customers.&quot;
+            </p>
+            <p className="font-avenir font-semibold text-navy text-[14px]">
+              - Clint McKinney, President, Austin Morgan Fire &amp; Safety, Inc.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================
           SECTION 7: INTERESTED IN JOINING
           Centered CTA on cream background
           ============================================================ */}

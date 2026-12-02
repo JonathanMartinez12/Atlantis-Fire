@@ -84,14 +84,14 @@ export default function Home() {
       >
         <div className="w-full h-full flex items-center" style={{ minHeight: '180px' }}>
           {/* Logo Row - responsive grid layout */}
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-[20px] px-[40px] lg:px-[60px] w-full items-center justify-items-center">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-[20px] px-[40px] lg:px-[40px] w-full items-center justify-items-center">
             {/* Allied FireProtection - 117.58px x 120px */}
             <Image
               src="/allied_logo.png"
               alt="Allied Fire Protection"
               width={118}
               height={120}
-              className="object-contain"
+              className="object-contain max-w-full"
               style={{ width: '117.58px', height: '120px' }}
             />
 
@@ -101,7 +101,7 @@ export default function Home() {
               alt="Bama Fire Protection"
               width={210}
               height={135}
-              className="object-contain"
+              className="object-contain max-w-full"
               style={{ width: '210px', height: '135px' }}
             />
 
@@ -111,7 +111,7 @@ export default function Home() {
               alt="McCoy Fire"
               width={120}
               height={120}
-              className="object-contain"
+              className="object-contain max-w-full"
               style={{ width: '120px', height: '120px' }}
             />
 
@@ -121,7 +121,7 @@ export default function Home() {
               alt="Keller&apos;s LLC"
               width={196}
               height={108}
-              className="object-contain"
+              className="object-contain max-w-full"
               style={{ width: '196.11px', height: '108.24px' }}
             />
 
@@ -131,7 +131,7 @@ export default function Home() {
               alt="AFP Armor"
               width={185}
               height={185}
-              className="object-contain"
+              className="object-contain max-w-full"
               style={{ width: '185px', height: '185px' }}
             />
 
@@ -141,8 +141,18 @@ export default function Home() {
               alt="Palmetto Fire"
               width={185}
               height={120}
-              className="object-contain"
+              className="object-contain max-w-full"
               style={{ width: '185px', height: '120px' }}
+            />
+
+            {/* Austin Morgan Fire & Safety */}
+            <Image
+              src="/austin_morgan_logo.png"
+              alt="Austin Morgan Fire & Safety"
+              width={176}
+              height={120}
+              className="object-contain max-w-full"
+              style={{ width: '176px', height: '120px' }}
             />
           </div>
         </div>

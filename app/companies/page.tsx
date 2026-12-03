@@ -136,7 +136,7 @@ export default function CompaniesPage() {
             <div className="flex-1 flex items-center justify-center p-[60px] lg:p-[80px]">
               <div className="relative w-full max-w-[300px]" style={{ aspectRatio: '1/1' }}>
                 <Image
-                  src="/bama_logo.png"
+                  src="/bama_fire.png"
                   alt="Bama Fire Protection"
                   fill
                   className="object-contain"

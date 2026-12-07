@@ -308,3 +308,101 @@
     transform: translateX(0);
   }
 }
+
+/* ============================================================
+   LOGO CAROUSEL (components/sections/LogoCarousel.tsx)
+   Two identical sets in one track; sliding by -50% loops seamlessly.
+   Spacing uses padding (not gap) so both halves are exactly equal.
+   ============================================================ */
+.logo-marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+.logo-marquee__track {
+  display: flex;
+  width: max-content;
+  animation: logoMarquee var(--marquee-duration, 35s) linear infinite;
+}
+
+.logo-marquee:hover .logo-marquee__track,
+.logo-marquee:focus-within .logo-marquee__track {
+  animation-play-state: paused;
+}
+
+.logo-marquee__set {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-marquee__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0 40px;
+}
+
+.logo-marquee__img {
+  height: var(--logo-h);
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+}
+
+.logo-marquee--grayscale .logo-marquee__item img {
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.logo-marquee--grayscale .logo-marquee__item:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+@media (max-width: 767px) {
+  .logo-marquee__item {
+    padding: 0 24px;
+  }
+  .logo-marquee__img {
+    height: calc(var(--logo-h) * 0.7);
+  }
+}
+
+@keyframes logoMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Reduced motion: no scrolling, show one wrapped row of logos */
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .logo-marquee__track {
+    animation: none;
+    width: 100%;
+    justify-content: center;
+  }
+  .logo-marquee__set {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 24px;
+  }
+  .logo-marquee__set[aria-hidden='true'] {
+    display: none;
+  }
+}

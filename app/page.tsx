@@ -2,6 +2,8 @@
 
 import Image from 'next/image'
 import Button from '@/components/ui/Button'
+import LogoCarousel from '@/components/sections/LogoCarousel'
+import { companyLogos } from '@/lib/data/companies'
 
 export default function Home() {
   return (
@@ -77,85 +79,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Light blue bar with logos - 1440px x 180px */}
+      {/* Light blue bar with logos - infinite carousel (min 180px tall, background #e5eef8) */}
       <section
-        className="w-full"
+        className="w-full flex items-center"
         style={{ backgroundColor: '#e5eef8', minHeight: '180px' }}
       >
-        <div className="w-full h-full flex items-center" style={{ minHeight: '180px' }}>
-          {/* Logo Row - responsive grid layout */}
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-[20px] px-[40px] lg:px-[40px] w-full items-center justify-items-center">
-            {/* Allied FireProtection - 117.58px x 120px */}
-            <Image
-              src="/allied_logo.png"
-              alt="Allied Fire Protection"
-              width={118}
-              height={120}
-              className="object-contain max-w-full"
-              style={{ width: '117.58px', height: '120px' }}
-            />
-
-            {/* Bama Fire Protection */}
-            <Image
-              src="/bama_fire.png"
-              alt="Bama Fire Protection"
-              width={210}
-              height={135}
-              className="object-contain max-w-full"
-              style={{ width: '210px', height: '135px' }}
-            />
-
-            {/* McCoy Fire - 120px x 120px */}
-            <Image
-              src="/mccoy_fire_logo.png"
-              alt="McCoy Fire"
-              width={120}
-              height={120}
-              className="object-contain max-w-full"
-              style={{ width: '120px', height: '120px' }}
-            />
-
-            {/* Keller's LLC - 196.11px x 108.24px */}
-            <Image
-              src="/kellers_logo.png"
-              alt="Keller&apos;s LLC"
-              width={196}
-              height={108}
-              className="object-contain max-w-full"
-              style={{ width: '196.11px', height: '108.24px' }}
-            />
-
-            {/* AFP Armor */}
-            <Image
-              src="/AFP Armor LG.png"
-              alt="AFP Armor"
-              width={185}
-              height={185}
-              className="object-contain max-w-full"
-              style={{ width: '185px', height: '185px' }}
-            />
-
-            {/* Palmetto Fire */}
-            <Image
-              src="/PalmettoFireLogo.png"
-              alt="Palmetto Fire"
-              width={185}
-              height={120}
-              className="object-contain max-w-full"
-              style={{ width: '185px', height: '120px' }}
-            />
-
-            {/* Austin Morgan Fire & Safety */}
-            <Image
-              src="/austin_morgan_logo.png"
-              alt="Austin Morgan Fire & Safety"
-              width={176}
-              height={120}
-              className="object-contain max-w-full"
-              style={{ width: '176px', height: '120px' }}
-            />
-          </div>
-        </div>
+        <LogoCarousel logos={companyLogos} />
       </section>
 
       {/* Cream transition */}

@@ -59,3 +59,23 @@ export const brandLogos = [
   { name: 'McCoy Fire', logo: '/mccoy_fire_logo.png' },
   { name: "Keller's", logo: '/kellers_logo.png' },
 ]
+
+export interface CompanyLogo {
+  name: string
+  src: string
+  /** Display size in px. Kept per-logo so each mark reads at a similar visual weight. */
+  width: number
+  height: number
+  href?: string
+}
+
+/** Logos shown in the homepage "Our Companies" carousel, in display order. */
+export const companyLogos: CompanyLogo[] = [
+  { name: 'Allied Fire Protection', src: '/allied_logo.png', width: 118, height: 120 },
+  { name: 'Bama Fire Protection', src: '/bama_fire.png', width: 210, height: 135 },
+  { name: 'McCoy Fire', src: '/mccoy_fire_logo.png', width: 120, height: 120 },
+  { name: "Keller's LLC", src: '/kellers_logo.png', width: 196, height: 108 },
+  { name: 'AFP Armor', src: '/AFP Armor LG.png', width: 185, height: 185 },
+  { name: 'Palmetto Fire', src: '/PalmettoFireLogo.png', width: 185, height: 120 },
+  { name: 'Austin Morgan Fire & Safety', src: '/austin_morgan_logo.png', width: 176, height: 120 },
+]

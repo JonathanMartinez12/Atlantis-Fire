@@ -39,7 +39,7 @@ export default function LogoCarousel({
         <li
           key={`${copy}-${logo.name}`}
           className="logo-marquee__item"
-          style={{ '--logo-h': `${logo.height}px` } as CSSProperties}
+          style={{ '--logo-w': `${logo.width}px`, '--logo-h': `${logo.height}px` } as CSSProperties}
         >
           {logo.href ? (
             <a
